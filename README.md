@@ -43,3 +43,68 @@ NLTK (Natural Language Toolkit): Used for Natural Language Processing (NLP) to c
     Final Results: The system displays the Name, Cuisines, Rating, and Cost of the top 10 recommended restaurants.
 
     Benefit: It provides a fast and easy way for users to compare and choose the best place to eat
+
+
+
+
+##  Dataset Information ----
+
+The dataset used for this project contains information about restaurants in Bangalore, including cuisines, ratings, location, and cost.
+
+* **Source:** [Kaggle - Zomato Bangalore Restaurants](https://www.kaggle.com/datasets/himanshupoddar/zomato-bangalore-restaurants)
+* **Size:** ~547 MB (Not uploaded to GitHub due to size limits)
+
+**Note:** To run this project locally, download the `zomato.csv` from the link above and place it in the `Dataset/` folder.
+
+---
+
+##  Features
+- **Data Preprocessing:** Cleaning and handling missing values in the Zomato dataset.
+- **Recommendation Engine:** Suggests similar restaurants based on cuisine and rating.
+- **Web Interface:** Interactive UI built with Flask, HTML, and CSS.
+- **Model Training:** Jupyter notebook included for model development.
+
+---
+
+##  Project Structure
+
+```text
+RestaurantRecommendationSystem/
+├── Dataset/
+│   └── zomato.csv (Download from Kaggle)
+├── Document/
+│   └── RRS.docx (Project Documentation)
+├── Flask/
+│   ├── static/          # CSS, JS, and Images
+│   ├── templates/       # HTML files (index.html, web.html)
+│   ├── app1.py          # Main Flask Application
+│   └── restaurant.pkl   # Saved Model (Optional)
+├── Model/
+│   └── train_model.ipynb # Machine Learning Notebook
+├── .gitignore           # Ignores large files
+└── README.md            # Project Overview
+
+
+
+Installation & Setup
+Clone the Repository:
+
+Bash
+git clone [https://github.com/PratikPatil156/Restaurant-Recommendation-System.git](https://github.com/PratikPatil156/Restaurant-Recommendation-System.git)
+cd Restaurant-Recommendation-System
+Add the Dataset:
+
+Download zomato.csv from Kaggle.
+
+Create a folder named Dataset (if not exists) and move the file there.
+
+Install Dependencies:
+
+Bash
+pip install flask pandas numpy scikit-learn
+Run the Flask App:
+
+Bash
+cd Flask
+python app1.py
+Open http://127.0.0.1:5000/ in your browser.
