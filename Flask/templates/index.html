@@ -1,0 +1,24 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <h2>Restaurant Recommendation System</h2>
+        <div class="nav-links"><a href="/">Home</a> <a href="/extractor">Recommend</a></div>
+    </div>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Build recommendation system with ease!!</h1>
+            <p>Build recommendation system with ease!!
+In this age of information overload, people use a variety of strategies to make choices about what to buy, how to spend their leisure time, and even where to go. Recommender systems automate some of these stratergies with the goal of providing affordable,The aim is to create a content-based recommender system in which when we will write a restaurant name, the Recommender system will look at the reviews of other restaurants, and the System will recommend us other restaurants with similar reviews and sort them from the highest-rated.</p>
+            <p><p>
+    <span>Test the system:</span>
+    <a href="/extractor"><button class="btn-recommend">Recommend</button></a>
+</p></p>
+        </div>
+        <img src="{{ url_for('static', filename='food.jpg') }}" alt="Food Image">
+    </div>
+</body>
+</html> 
